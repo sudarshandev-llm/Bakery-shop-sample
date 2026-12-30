@@ -1,73 +1,39 @@
-<div align="center">
-  <h1>🥐 Sugar Rush Bakery</h1>
-  <h3>Artisan Bakery Landing Page</h3>
-  <br/>
-  <p>
-    <a href="https://sudarshandev-llm.github.io/Bakery-shop-sample/" target="_blank">
-      <img src="https://img.shields.io/badge/🚀-Live%20Demo-FF6B6B?style=for-the-badge&logo=githubpages&logoColor=white"/>
-    </a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/github/last-commit/sudarshandev-llm/Bakery-shop-sample?style=flat-square&color=FF6B6B"/>
-    <img src="https://img.shields.io/github/repo-size/sudarshandev-llm/Bakery-shop-sample?style=flat-square&color=FF6B6B"/>
-    <img src="https://img.shields.io/github/languages/top/sudarshandev-llm/Bakery-shop-sample?style=flat-square&color=FF6B6B"/>
-    <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"/>
-    <img src="https://img.shields.io/badge/Three.js-3D-000000?style=flat-square&logo=three.js"/>
-  </p>
-</div>
+# Sugar Rush Bakery
+
+Responsive artisan bakery sample landing page built with HTML5, CSS3, and Three.js WebGL visuals.
+
+**Live Demo:** [https://sudarshandev-llm.github.io/Bakery-shop-sample/](https://sudarshandev-llm.github.io/Bakery-shop-sample/)
+
+> **Screenshot:** _Add a screenshot of the landing page here._
 
 ---
 
-## 📋 Overview
+## Features
 
-A visually stunning single-page landing page for **Sugar Rush Bakery**, an artisan bakery brand. Features a 3D interactive background, glassmorphism UI, and smooth animations.
+- Single-page bakery showcase with Hero, About, Menu, Gallery, Reviews, and Contact sections.
+- Interactive Three.js WebGL canvas element loaded directly in `index.html`.
+- Responsive layout across desktop and mobile screens.
 
-### 🎯 Features
+## Tech Stack
 
-| Feature | Description |
-|---------|-------------|
-| 🌌 **3D Animated Background** | Three.js floating orbs with parallax effect |
-| 🪟 **Glassmorphism UI** | Modern frosted-glass design |
-| 🧲 **Magnetic Buttons** | Interactive hover effects |
-| ✨ **Ripple Effects** | Click feedback animations |
-| 📜 **Scroll Animations** | Intersection Observer fade-up effects |
-| 📱 **Responsive Design** | Mobile-friendly layout |
-| 📋 **Full Sections** | Hero, About, Menu, Gallery, Testimonials, Contact |
+- HTML5, CSS3, JavaScript, Three.js (CDN), GitHub Pages
 
----
+## System Architecture
 
-## 🚀 Live Demo
+Single static document (`index.html`) combining layout markup, styling, and Three.js rendering script with zero build step.
 
-**👉 [Visit Sugar Rush Bakery](https://sudarshandev-llm.github.io/Bakery-shop-sample/)**
+## Getting Started
 
----
+Open `index.html` in a browser, or serve locally:
 
-## 🛠️ Tech Stack
+```bash
+python -m http.server 8000
+```
 
-- **Three.js** — 3D graphics & parallax background
-- **HTML5** — Semantic structure
-- **CSS3** — Custom properties, keyframe animations, responsive design
-- **Vanilla JS** — Interactivity & animations
+## Credits
 
----
+Created by Sudarshan Hadmode.
 
-## 🖼️ Sections
+## License
 
-1. **Hero** — Gradient text with animated entrance
-2. **About** — Stats showcase (50+ recipes, 12k customers, 8 awards)
-3. **Menu** — Product cards (croissant, sourdough, cupcake, cookie, tart, cake)
-4. **Gallery** — Visual showcase
-5. **Testimonials** — Customer reviews
-6. **Contact** — Inquiry form
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**.
-
----
-
-<div align="center">
-  <sub>Built with ❤️ by <strong>Team Alum</strong></sub>
-</div>
+Licensed under the [MIT License](LICENSE).
